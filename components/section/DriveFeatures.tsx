@@ -1,5 +1,5 @@
 import { Container } from "@/components/ui/container";
-
+import logo from '@/public/images/drive.jpg'
 const FEATURES = [
   {
     title: "Your files, all in one place",
@@ -35,7 +35,8 @@ export function DriveFeatures() {
               <div className="absolute inset-0 flex items-center justify-center">
                 <div className="flex h-32 w-32 items-center justify-center rounded-full bg-white shadow-lg md:h-40 md:w-40">
                   <div className="flex h-20 w-20 items-center justify-center bg-gradient-to-br from-[#4285f4] via-[#34a853] to-[#fbbc04] md:h-24 md:w-24">
-                    <span className="text-2xl font-bold text-white md:text-3xl">G</span>
+                    <span className="text-2xl font-bold text-white md:text-3xl">                <img src={logo.src} alt="Nest Nepal Logo" className="h-8 w-8" />
+</span>
                   </div>
                 </div>
               </div>

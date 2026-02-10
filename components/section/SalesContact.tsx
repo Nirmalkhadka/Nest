@@ -1,6 +1,6 @@
 import { Container } from "@/components/ui/container";
 import { WHATSAPP_LINK, CONTACT } from "@/lib/constants";
-
+import logo from "@/public/images/4.jpg";
 const APP_ICONS = [
   { color: "bg-[#ea4335]" },
   { color: "bg-[#4285f4]" },
@@ -66,8 +66,8 @@ export function SalesContact() {
               className="relative flex min-h-[280px] items-center justify-center bg-gradient-to-br from-blue-100 via-green-50 to-yellow-100 md:min-h-[400px]"
               aria-hidden
             >
-              <div className="flex h-32 w-32 items-center justify-center rounded-full bg-white/80 text-4xl font-bold text-gray-400 shadow">
-                N
+              <div className="flex h-full w-full items-center justify-center rounded-full bg-white/80 text-4xl font-bold text-gray-400 shadow">
+                <img src={logo.src} alt="Nest Nepal"     className="h-full w-full object-cover"/>
               </div>
             </div>
           </div>
