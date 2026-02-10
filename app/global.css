@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --color-google-blue: #4285f4;
+  --color-google-red: #ea4335;
+  --color-google-green: #34a853;
+  --color-google-yellow: #fbbc04;
+  --color-accent-pink: #ff6b9d;
+  --color-accent-pink-light: #ffccdd;
+  --color-nest-blue: #1a237e;
+  --color-nest-blue-light: #3949ab;
+  --color-text-primary: #1a1a1a;
+  --color-text-muted: #666666;
+  --color-strikethrough: #999999;
+  --font-sans: var(--font-geist-sans), var(--font-devanagari), ui-sans-serif, system-ui, sans-serif;
+}
